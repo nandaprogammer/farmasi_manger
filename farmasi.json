@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1776040497,
+        "namaobat": "Paracetamol 500 mg",
+        "foto": "https://img-cdn.medkomtek.com/cErkloZV8D9H84lswrsEXUg3dFM=/730x411/smart/filters:quality(100):format(webp)/drugs/FQMAOmbA1ugukq485DdRn/original/1660814026-paracetamol-500mg.jpg",
+        "kategori": "Kaplet",
+        "deskripsi": "penahan nyeri"
+    },
+    {
+        "id": 1776040638,
+        "namaobat": "OBH COMBI Dewasa",
+        "foto": "https://d3bbrrd0qs69m4.cloudfront.net/images/product/large/apotek_online_k24klik_20200103061001303669_OBH-COMBI-PLUS-BATUK-FLU-MADU-SYR-100ML.jpg",
+        "kategori": "Sirup",
+        "deskripsi": "Obat Batuk Pilek"
+    },
+    {
+        "id": 1776040966,
+        "namaobat": "Rhinos Sr Dewasa 5mg",
+        "foto": "https://images.alodokter.com/dk0z4ums3/image/upload/v1692150696/attached_image/rhinos-sr.jpg",
+        "kategori": "Kapsul",
+        "deskripsi": "Obat Beingusan"
+    },
+    {
+        "id": 1776041054,
+        "namaobat": "Nacl Infus",
+        "foto": "https://siopen.balangankab.go.id/storage/merchant/products/2024/04/22/88a43f9a50c9e33ce64c1e6b3d3c68ca.jpg",
+        "kategori": "Alat Kesehatan",
+        "deskripsi": "Sagan Infusan"
+    },
+    {
+        "id": 1776041358,
+        "namaobat": "Vitamin Trifa 50 mg",
+        "foto": "https://siplahtelkom.com/public/products/198517/4081426/280884.e41aa0b9-bece-4a44-a1fb-e016c556328c.VITAMIN-c.jpg",
+        "kategori": "Vitamin",
+        "deskripsi": "Obat sakit kepala"
+    },
+    {
+        "id": 1776046404,
+        "namaobat": "Paracetamol 500 mg",
+        "deskripsi": "Obat sakit kepala",
+        "foto": "https://img-cdn.medkomtek.com/cErkloZV8D9H84lswrsEXUg3dFM=/730x411/smart/filters:quality(100):format(webp)/drugs/FQMAOmbA1ugukq485DdRn/original/1660814026-paracetamol-500mg.jpg",
+        "kategori": "Kaplet"
+    },
+    {
+        "id": 1776048818,
+        "namaobat": "Paracetamol 500 m",
+        "deskripsi": "Obat sakit kepala",
+        "foto": "https://siopen.balangankab.go.id/storage/merchant/products/2024/04/22/88a43f9a50c9e33ce64c1e6b3d3c68ca.jpg",
+        "kategori": "Kaplet"
+    }
+]
